@@ -12,6 +12,16 @@ https://raw.githubusercontent.com/Gezeek/shadowrocket-config/main/shadowrocket.c
 
 节点不在本仓库里，继续在首页添加订阅/节点；国外流量走首页当前选中的节点（`PROXY`）。
 
+## 服务分组版（可选）
+
+从 LOWERTOP `lazy_group.conf` 提取了服务分组（AI/YouTube/Netflix/Disney+/Max/Spotify/Telegram/Twitter/Facebook/TikTok/PayPal/Amazon/苹果/谷歌/微软/哔哩哔哩/游戏平台）和地区自动测速分组（香港/台湾/日本/新加坡/韩国/美国/德国，地区筛选已加入 HKC、sea、usf1、Latax、dero 线路名），规则集换成 SynlenceRule 并同样带广告拦截。想按服务切地区节点时导入这一版：
+
+```
+https://raw.githubusercontent.com/Gezeek/shadowrocket-config/main/shadowrocket-group.conf
+```
+
+两版二选一，不要同时启用。两版都带 `update-url` 指向本仓库，更新配置时自动拉取最新版。
+
 ## 规则顺序
 
 1. 广告拦截：AWAvenue 规则集 → `REJECT`
